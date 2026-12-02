@@ -108,6 +108,7 @@ class SessionManager {
     const browser = await chromium.launch({
       executablePath,
       headless,
+      chromiumSandbox: true,
       args: ['--disable-extensions'],
     });
     this[slot] = browser;
